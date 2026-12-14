@@ -1,4 +1,3 @@
-# Java-AI-Full-Stack-Learning
-This is created for the Learning Purpose
-
-Week 1: HTML, CSS, JavaScript. Project: Records Explorer.
+# Java AI Full Stack Learning
+## Week 1: HTML, CSS, JavaScript
+Project: Records Explorer (`week1/records-explorer`)
